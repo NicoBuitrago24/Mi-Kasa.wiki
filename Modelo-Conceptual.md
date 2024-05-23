@@ -3,4 +3,4 @@
 # Modelo Conceptual Nicolas
 ![Tablero en blanco](https://github.com/NicoBuitrago24/Ing-de-Software/assets/159968527/d1422761-3bee-46be-bb7e-b0d310ef8696)
 # Modelo Conceptual Final
-![ingsoft](https://github.com/NicoBuitrago24/Ing-de-Software/assets/159968527/00f45aec-2c7c-44de-ba49-1122b52603e8)
+![ingsoft](![Ing Software](https://github.com/NicoBuitrago24/Mi-Kasa/assets/142688597/1175d85e-1448-4165-bfaf-f581b61cd560))
